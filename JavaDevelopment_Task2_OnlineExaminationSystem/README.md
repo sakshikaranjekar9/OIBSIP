@@ -89,3 +89,12 @@ The timer is implemented using:
 
 ```java
 javax.swing.Timer
+
+👩‍💻 Author
+Sakshi Karanjekar
+
+GitHub: https://github.com/sakshikaranjekar9
+
+LinkedIn: https://linkedin.com/in/sakshi-karanjekar
+
+
